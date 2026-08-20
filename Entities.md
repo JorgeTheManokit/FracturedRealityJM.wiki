@@ -37,7 +37,7 @@
 * Movement type: Walking
 * Attacks: Melee, Terrain Destruction
 
-# Boss Fights
+# Boss Fights (Phase 1)
 
 ## Starseer
 * Health: 1000
