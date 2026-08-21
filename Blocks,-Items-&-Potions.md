@@ -7,6 +7,10 @@
 * Usable to access to Reality's Edge.
 ## Disk Burner
 * Used to burn Ludwigs' Logs onto Blank Discs.
+## Grappling Point
+* Used as points to grapple towards with the grappling hook.
+## Hook Fabricator
+* Creates grappling hooks.
 # Items
 ## Void Drop
 * Dropped by Void Beings when killed, crafting ingredient.
@@ -25,6 +29,8 @@
 ## Void Jetpack
 * Enables creative flight when in any dimension besides Reality's Edge.
 * Elytra sidegrade.
+## Grappling Hook
+* Slowly pulls player towards Grappling Points when used.
 ## Blank Disc
 * Used in the Disc Burner.
 ## Log Disc
